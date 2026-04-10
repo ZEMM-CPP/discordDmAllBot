@@ -1,0 +1,7 @@
+{
+    "token": "",
+    "message": "",
+    "delayMinBetweenMessages": 3000,
+    "delayMaxBetweenMessage": 4000,
+    "excludedIds": []
+}
